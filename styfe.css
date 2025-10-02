@@ -1,0 +1,53 @@
+.navbar-container {
+    display: flex;
+    padding:10px 20px;
+    justify-content: space-between;
+}
+.nav-list ul {
+    list-style: none;
+    display: flex; 
+    gap: 20px;
+}
+.brand-logo img {
+    height: 50px;
+}
+.content {
+    display: flex;
+    margin: 0 100px;
+    gap: 50px;
+    align-items: center;
+}
+.content-image img {
+    height: 300px;
+}
+.tombolLanjut {             
+    background-color:red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.social-media a {
+    background-color: rgba(94, 60, 60, 0.543);
+    color: white;
+    border: none;
+    padding: 1px 10px;
+    justify-content: space-between;
+}
+.social-media {
+    position: fixed;        
+    top: 150px;               
+    right: 0;
+    background-color: rgba(255, 0, 0, 0.989);
+    padding: 20px 10px;
+    border-radius: 8px;        
+}
+.social-media ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column; 
+    gap: 30px;
+    align-items: center;
+}
